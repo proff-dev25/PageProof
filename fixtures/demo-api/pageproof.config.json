@@ -1,0 +1,32 @@
+{
+  "name": "demo-api",
+  "baseUrl": "http://127.0.0.1:3112",
+  "endpoints": [
+    {
+      "name": "offset",
+      "path": "/api/items",
+      "mode": "offset",
+      "pageParam": "page",
+      "limitParam": "limit",
+      "defaultLimit": 5,
+      "uniqueKey": "id"
+    },
+    {
+      "name": "cursor",
+      "path": "/api/items-cursor",
+      "mode": "cursor",
+      "cursorParam": "cursor",
+      "limitParam": "limit",
+      "defaultLimit": 5,
+      "uniqueKey": "id"
+    }
+  ],
+  "writers": [
+    {
+      "name": "insert",
+      "request": { "method": "POST", "path": "/api/items", "body": { "name": "pp-writer-item" } },
+      "count": 12,
+      "intervalMs": 25
+    }
+  ]
+}

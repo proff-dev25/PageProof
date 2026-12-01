@@ -1,0 +1,31 @@
+{
+  "name": "pageproof",
+  "version": "0.1.0",
+  "description": "Prove your cursor survives concurrent inserts. Most don't. Pagination-correctness invariants against a live REST API.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Anik Paul",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "pageproof": "bin/pageproof.mjs"
+  },
+  "scripts": {
+    "cli": "tsx src/cli/index.ts",
+    "dev": "tsx watch src/server/index.ts",
+    "dev:fixture": "tsx fixtures/demo-api/server.ts",
+    "demo": "tsx src/cli/index.ts demo",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
