@@ -41,6 +41,7 @@
     if (name === "run") loadRunTab();
     if (name === "results") loadResultsTab();
     if (name === "docs") loadDocsTab();
+    if (name === "creator") { /* __creator_tab_support__ static pane */ }
   }
 
   const skeletons = (n) => Array.from({ length: n }, () => '<div class="skeleton"></div>').join("");
